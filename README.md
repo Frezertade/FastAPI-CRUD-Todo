@@ -81,6 +81,10 @@ FastAPI-CRUD-Todo/
 └── README.md                # Project documentation
 ```
 
+## Error Handling 🚦
+
+Basic 404 checks are in place for the most critical paths. The app relies on FastAPI's built-in error responses for everything else, which is good enough for a project this size. Comprehensive error handling is on the roadmap but not a priority right now.
+
 ## Contributing 🤝
 Contributions are welcome! Please feel free to submit issues, fork the repository, and create pull requests.
 
